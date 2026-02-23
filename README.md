@@ -1,12 +1,17 @@
+<h1 align="center">Hey there, I'm Aryan 👋</h1>
 
+<div id="badges" align="center">
+  <a href="https://www.linkedin.com/in/aryanmparekh/">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+  </a>
+  <a href="https://x.com/aryanmparekh">
+    <img src="https://img.shields.io/badge/Twitter-black?style=for-the-badge&logo=x&logoColor=white" alt="Twitter Badge"/>
+  </a>
+</div>
 
-## :chart_with_upwards_trend:  Stats
-[![My github stats](https://github-readme-stats.vercel.app/api?username=arypar&count_private=true&show_icons=true&title_color=41b883&icon_color=41b883&text_color=fffefe&bg_color=273849)](https://github.com/anuraghazra/github-readme-stats)
+---
 
-## Languages I've Used
-![](https://img.shields.io/badge/node.js%20-%2343853D.svg?&style=for-the-badge&logo=node.js&logoColor=white) ![](https://img.shields.io/badge/javascript%20-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![](https://img.shields.io/badge/python%20-%2314354C.svg?&style=for-the-badge&logo=python&logoColor=white) ![](https://img.shields.io/badge/java-%23ED8B00.svg?&style=for-the-badge&logo=java&logoColor=white)
+- 🎓 Computer Science + Math @ UC Berkeley
+- 📫 Reach me at aryanparekh@berkeley.edu
+- 🚀 Probably building something game changing right now
 
-
-### Stats
-![github stats](https://github-readme-stats.vercel.app/api?username=arypar&show_icons=true&theme=tokyonight)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arypar&layout=compact&theme=tokyonight)](https://github.com/will15ham/github-readme-stats)
