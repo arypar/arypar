@@ -12,6 +12,4 @@
 ---
 
 - 🎓 Computer Science + Math @ UC Berkeley
-- 📫 Reach me at aryanparekh@berkeley.edu
-- 🚀 Probably building something game changing right now
-
+- 📫 Reach me at aryan@toolqit.ai // aryanparekh@berkeley.edu
